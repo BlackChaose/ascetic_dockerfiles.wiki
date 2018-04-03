@@ -3,4 +3,4 @@
 * [Python 2](https://docs.python.org/2.7/)
 
 ***
-* [for brains](https://www.codewars.com)
+* [for warm-up](https://www.codewars.com)
