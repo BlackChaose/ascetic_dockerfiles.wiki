@@ -8,6 +8,7 @@
 * [another paper on habrahabr](https://habrahabr.ru/post/310460/#ownimage)
 * ["Study-book" by docker](https://dev-ops-notes.ru/%D1%83%D1%87%D0%B5%D0%B1%D0%BD%D0%B8%D0%BA-docker/)
 * [MySQL & Docker](https://dev.mysql.com/doc/mysql-installation-excerpt/5.5/en/docker-mysql-getting-started.html)
+* [Another paper from proglib.io](https://proglib.io/p/docker/)
 
 ***
 
