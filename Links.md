@@ -17,3 +17,6 @@
 * [Use volumes in docker](https://docs.docker.com/storage/volumes/)
 * [Compiling and installing MySQL](http://www.mysql.ru/docs/mysql-man-5.0-en/installing.html#installing-source)
 * [Paper about compile and install Apache+PHP+MySQL](https://teklimbu.wordpress.com/2007/10/08/configuring-apache-2x-with-php-5x-and-mysql-5x/)`***!!Attention: - links to disttibutive not official!!!! download distributive only form oficial sites!!***`
+
+***
+* [arhive of old php source](http://museum.php.net/)
